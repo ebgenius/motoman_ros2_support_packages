@@ -6,7 +6,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_es_support/meshes/es/visual/base_link.stl"/>
+          <mesh filename="package://motoman_es_support/meshes/es/visual/base_link.glb"/>
         </geometry>
         <material name="blue">
           <color rgba="0 0 1 1"/>
@@ -25,7 +25,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_es_support/meshes/es/visual/link_s.stl"/>
+          <mesh filename="package://motoman_es_support/meshes/es/visual/link_s.glb"/>
         </geometry>
         <material name="blue"/>
       </visual>
@@ -41,7 +41,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_es_support/meshes/es/visual/link_l.stl"/>
+          <mesh filename="package://motoman_es_support/meshes/es/visual/link_l.glb"/>
         </geometry>
         <material name="blue"/>
       </visual>
@@ -57,7 +57,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_es_support/meshes/es200_120/visual/link_3.stl"/>
+          <mesh filename="package://motoman_es_support/meshes/es200_120/visual/link_3.glb"/>
         </geometry>
         <material name="blue"/>
       </visual>
@@ -73,7 +73,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_es_support/meshes/es200_120/visual/link_4.stl"/>
+          <mesh filename="package://motoman_es_support/meshes/es200_120/visual/link_4.glb"/>
         </geometry>
         <material name="blue"/>
       </visual>
@@ -89,7 +89,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_es_support/meshes/es/visual/link_b.stl"/>
+          <mesh filename="package://motoman_es_support/meshes/es/visual/link_b.glb"/>
         </geometry>
         <material name="blue"/>
       </visual>
@@ -105,7 +105,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_es_support/meshes/es/visual/link_t.stl"/>
+          <mesh filename="package://motoman_es_support/meshes/es/visual/link_t.glb"/>
         </geometry>
         <material name="black">
           <color rgba="0 0 0 1"/>

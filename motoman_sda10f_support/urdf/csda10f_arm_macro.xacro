@@ -5,7 +5,7 @@
       <visual>
         <origin rpy="0 0 0" xyz="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_1.stl"/>
+          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_1.glb"/>
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -20,7 +20,7 @@
       <visual>
         <origin rpy="0 0 0" xyz="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_2.stl"/>
+          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_2.glb"/>
         </geometry>
         <xacro:material_yaskawa_white/>
       </visual>
@@ -35,7 +35,7 @@
       <visual>
         <origin rpy="0 0 0" xyz="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_3.stl"/>
+          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_3.glb"/>
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -50,7 +50,7 @@
       <visual>
         <origin rpy="0 0 0" xyz="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_4.stl"/>
+          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_4.glb"/>
         </geometry>
         <xacro:material_yaskawa_white/>
       </visual>
@@ -65,7 +65,7 @@
       <visual>
         <origin rpy="0 0 0" xyz="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_5.stl"/>
+          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_5.glb"/>
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -80,7 +80,7 @@
       <visual>
         <origin rpy="0 0 0" xyz="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_6.stl"/>
+          <mesh filename="package://motoman_sda10f_support/meshes/sda10f/visual/link_6.glb"/>
         </geometry>
         <xacro:material_yaskawa_white/>
       </visual>
@@ -94,7 +94,7 @@
     <link name="${prefix}link_7">
       <visual>
         <geometry>
-          <mesh filename="package://motoman_sda10f_support/meshes/csda10f/visual/link_7.stl" />
+          <mesh filename="package://motoman_sda10f_support/meshes/csda10f/visual/link_7.glb" />
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>

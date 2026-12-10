@@ -8,7 +8,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/base_link.stl" />
+        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/base_link.glb" />
       </geometry>
       <xacro:material_yaskawa_blue/>
     </visual>
@@ -23,7 +23,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_1.stl" />
+        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_1.glb" />
       </geometry>
       <xacro:material_yaskawa_blue/>
     </visual>
@@ -38,7 +38,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_2.stl" />
+        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_2.glb" />
       </geometry>
       <xacro:material_yaskawa_blue/>
     </visual>
@@ -53,7 +53,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_3.stl" />
+        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_3.glb" />
       </geometry>
       <xacro:material_yaskawa_blue/>
     </visual>
@@ -68,7 +68,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_4.stl" />
+        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_4.glb" />
       </geometry>
       <xacro:material_yaskawa_blue/>
     </visual>
@@ -83,7 +83,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_5.stl" />
+        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_5.glb" />
       </geometry>
       <xacro:material_yaskawa_blue/>
     </visual>
@@ -98,7 +98,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_6.stl" />
+        <mesh filename="package://motoman_ms210_support/meshes/ms210/visual/link_6.glb" />
       </geometry>
       <xacro:material_yaskawa_blue/>
     </visual>

@@ -9,7 +9,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/base_link.dae" />
+        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/base_link.glb" />
       </geometry>
     </visual>
     <collision>
@@ -24,7 +24,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_1.dae" />
+        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_1.glb" />
       </geometry>
     </visual>
     <collision>
@@ -47,7 +47,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_2.dae" />
+        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_2.glb" />
       </geometry>
     </visual>
     <collision>
@@ -70,7 +70,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_3.dae" />
+        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_3.glb" />
       </geometry>
     </visual>
     <collision>
@@ -93,7 +93,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_4.dae" />
+        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_4.glb" />
       </geometry>
     </visual>
     <collision>
@@ -116,7 +116,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_5.dae" />
+        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_5.glb" />
       </geometry>
     </visual>
     <collision>
@@ -139,7 +139,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_6.dae" />
+        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_6.glb" />
       </geometry>
     </visual>
     <collision>
@@ -162,7 +162,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_7.dae" />
+        <mesh filename="package://motoman_sia5d_support/meshes/sia5d/visual/link_7.glb" />
       </geometry>
     </visual>
     <collision>

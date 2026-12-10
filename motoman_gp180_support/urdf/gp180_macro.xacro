@@ -8,7 +8,7 @@
     <link name="${prefix}base_link">
         <visual>
             <geometry>
-                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/base_link.stl"/>
+                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/base_link.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -21,7 +21,7 @@
     <link name="${prefix}link_1">
         <visual>
             <geometry>
-                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/link_1.stl"/>
+                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/link_1.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -35,7 +35,7 @@
         <visual>
             <origin rpy="${radians(90)} 0 ${radians(90)}" />
             <geometry>
-                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/link_2.stl"/>
+                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/link_2.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -50,7 +50,7 @@
         <visual>
             <origin rpy="${radians(-90)} 0 ${radians(-90)}" />
             <geometry>
-                <mesh filename="package://motoman_gp180_support/meshes/gp180/visual/link_3.stl"/>
+                <mesh filename="package://motoman_gp180_support/meshes/gp180/visual/link_3.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -65,7 +65,7 @@
         <visual>
             <origin rpy="0 ${radians(90)} 0" xyz="0 0 1.225"/>
             <geometry>
-                <mesh filename="package://motoman_gp180_support/meshes/gp180/visual/link_4.stl"/>
+                <mesh filename="package://motoman_gp180_support/meshes/gp180/visual/link_4.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -80,7 +80,7 @@
         <visual>
             <origin rpy="${radians(-90)} 0 ${radians(-90)}" />
             <geometry>
-                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/link_5.stl"/>
+                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/link_5.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -95,7 +95,7 @@
         <visual>
             <origin rpy="0 ${radians(90)} 0" />
             <geometry>
-                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/link_6.stl"/>
+                <mesh filename="package://motoman_gp180_support/meshes/gp180_120/visual/link_6.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
