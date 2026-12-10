@@ -7,7 +7,7 @@
     <link name="${prefix}base_link">
       <visual>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/base_link.dae"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/base_link.glb"/>
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -20,7 +20,7 @@
     <link name="${prefix}link_1">
       <visual>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_1.dae"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_1.glb"/>
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -33,7 +33,7 @@
     <link name="${prefix}link_2">
       <visual>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_2.dae"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_2.glb"/>
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -46,7 +46,7 @@
     <link name="${prefix}link_3">
       <visual>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_3.dae"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_3.glb"/>
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -59,7 +59,7 @@
     <link name="${prefix}link_4">
       <visual>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_4.dae"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_4.glb"/>
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -72,7 +72,7 @@
     <link name="${prefix}link_5">
       <visual>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_5.dae"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_5.glb"/>
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -85,7 +85,7 @@
     <link name="${prefix}link_6">
       <visual>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_6.dae"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/visual/link_6.glb"/>
         </geometry>
         <xacro:material_yaskawa_silver/>
       </visual>

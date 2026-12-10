@@ -5,7 +5,7 @@
     <link name="${prefix}torso_base_link">
       <visual>
         <geometry>
-          <mesh filename="package://motoman_sda10f_support/meshes/torso/visual/base_link.stl" />
+          <mesh filename="package://motoman_sda10f_support/meshes/torso/visual/base_link.glb" />
         </geometry>
         <xacro:material_yaskawa_blue/>
       </visual>
@@ -19,7 +19,7 @@
       <visual>
         <origin rpy="0 0 0" xyz="0 0 0"/>
         <geometry>
-          <mesh filename="package://motoman_sda10f_support/meshes/torso/visual/link_1.stl"/>
+          <mesh filename="package://motoman_sda10f_support/meshes/torso/visual/link_1.glb"/>
         </geometry>
         <xacro:material_yaskawa_white/>
       </visual>

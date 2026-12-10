@@ -7,7 +7,7 @@
     <link name="${prefix}base_link">
         <visual>
             <geometry>
-                <mesh filename="package://motoman_mh12_support/meshes/visual/base_link.stl"/>
+                <mesh filename="package://motoman_mh12_support/meshes/visual/base_link.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -20,7 +20,7 @@
     <link name="${prefix}link_1">
         <visual>
             <geometry>
-                <mesh filename="package://motoman_mh12_support/meshes/visual/link_1.stl"/>
+                <mesh filename="package://motoman_mh12_support/meshes/visual/link_1.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -33,7 +33,7 @@
     <link name="${prefix}link_2">
         <visual>
             <geometry>
-                <mesh filename="package://motoman_mh12_support/meshes/visual/link_2.stl"/>
+                <mesh filename="package://motoman_mh12_support/meshes/visual/link_2.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -46,7 +46,7 @@
     <link name="${prefix}link_3">
         <visual>
             <geometry>
-                <mesh filename="package://motoman_mh12_support/meshes/visual/link_3.stl"/>
+                <mesh filename="package://motoman_mh12_support/meshes/visual/link_3.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -59,7 +59,7 @@
     <link name="${prefix}link_4">
         <visual>
             <geometry>
-                <mesh filename="package://motoman_mh12_support/meshes/visual/link_4.stl"/>
+                <mesh filename="package://motoman_mh12_support/meshes/visual/link_4.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -72,7 +72,7 @@
     <link name="${prefix}link_5">
         <visual>
             <geometry>
-                <mesh filename="package://motoman_mh12_support/meshes/visual/link_5.stl"/>
+                <mesh filename="package://motoman_mh12_support/meshes/visual/link_5.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>
@@ -85,7 +85,7 @@
     <link name="${prefix}link_6">
         <visual>
             <geometry>
-                <mesh filename="package://motoman_mh12_support/meshes/visual/link_6.stl"/>
+                <mesh filename="package://motoman_mh12_support/meshes/visual/link_6.glb"/>
             </geometry>
             <xacro:material_yaskawa_blue/>
         </visual>

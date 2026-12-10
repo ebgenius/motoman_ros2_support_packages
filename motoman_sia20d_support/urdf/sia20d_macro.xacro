@@ -7,7 +7,7 @@
         <link name="${prefix}base_link">
             <visual>
                 <geometry>
-                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/base_link.stl" />
+                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/base_link.glb" />
                 </geometry>
                 <xacro:material_yaskawa_blue/>
             </visual>
@@ -22,7 +22,7 @@
             <visual>
                 <origin rpy="0 0 ${radians(180)}" xyz="0 0 0"/>
                 <geometry>
-                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_1.stl"/>
+                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_1.glb"/>
                 </geometry>
                 <xacro:material_yaskawa_white/>
             </visual>
@@ -38,7 +38,7 @@
             <visual>
                 <origin rpy="${radians(90)} ${radians(180)} ${radians(180)}" xyz="0 0 0"/>
                 <geometry>
-                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_2.stl"/>
+                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_2.glb"/>
                 </geometry>
                 <xacro:material_yaskawa_blue/>
             </visual>
@@ -54,7 +54,7 @@
             <visual>
                 <origin rpy="0 0 0" xyz="0 0 0"/>
                 <geometry>
-                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_3.stl"/>
+                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_3.glb"/>
                 </geometry>
                 <xacro:material_yaskawa_white/>
             </visual>
@@ -70,7 +70,7 @@
             <visual>
                 <origin rpy="${radians(90)} ${radians(-180)} ${radians(180)}" xyz="0 0 0"/>
                 <geometry>
-                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_4.stl"/>
+                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_4.glb"/>
                 </geometry>
                 <xacro:material_yaskawa_blue/>
             </visual>
@@ -86,7 +86,7 @@
             <visual>
                 <origin rpy="0 0 0" xyz="0 0 0"/>
                 <geometry>
-                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_5.stl"/>
+                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_5.glb"/>
                 </geometry>
                 <xacro:material_yaskawa_white/>
             </visual>
@@ -102,7 +102,7 @@
             <visual>
                 <origin rpy="${radians(-90)} 0 0" xyz="0 0 0"/>
                 <geometry>
-                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_6.stl"/>
+                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_6.glb"/>
                 </geometry>
                 <xacro:material_yaskawa_blue/>
             </visual>
@@ -117,7 +117,7 @@
         <link name="${prefix}link_7">
             <visual>
                 <geometry>
-                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_7.stl" />
+                    <mesh filename="package://motoman_sia20d_support/meshes/sia20d/visual/link_7.glb" />
                 </geometry>
                 <xacro:material_yaskawa_white/>
             </visual>
