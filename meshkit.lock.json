@@ -9388,123 +9388,123 @@
       "geometry": {
         "aabb_max": [
           0.06719999760389328,
-          2.384190067594716e-10,
-          0.10999999940395355
+          0.10999999940395355,
+          0.17949999868869781
         ],
         "aabb_min": [
           -0.12919999659061432,
-          -0.17949999868869781,
-          -0.10750000178813934
+          -0.10750000178813934,
+          -2.384190067594716e-10
         ],
         "area": 0.18272812044210984,
         "centroid": [
           -0.02766298139409969,
-          -0.07162064804619227,
-          0.0002558430849923321
+          0.0002558430849923321,
+          0.07162064804619227
         ],
-        "digest": "8f381e572cf578c682fdb66f6a3d63eeb21c28fe701162a6b6213164208cdf0f",
+        "digest": "67165c30a374d2f94882bc974ddcdc49727ef82fe7d1a1531e885c474506c669",
         "triangles": 726
       },
       "materials": "meshkit",
       "meshkit": "0.1.0",
       "normal_deviation": [
-        3.5362889630291674,
+        3.5362889630292194,
         8.19078209635697,
         37.674432780667104
       ],
       "normals": "smoothed",
-      "sha256": "dfb422dbd86df60e30ee96c41484d8bdf78256a2ca66f347a7727c163fca4407",
+      "sha256": "fc89c1b24e891f75458e8b9c3a4b29a17c5e0d37868117d187ac5ad1bbb29c2e",
       "smooth_angle": 30.0,
       "source": "motoman_sia5d_support/meshes/sia5d/visual/base_link.dae",
-      "source_sha256": "6d4600e74dfe00d27c9deaf835446921f358488dc88a9060082cd4ef56b60eb6"
+      "source_sha256": "f6d666533fd314c424c913105d39e73007e54a617e2ed56089ab400f88fd1bb4"
     },
     "motoman_sia5d_support/meshes/sia5d/visual/link_1.glb": {
       "geometry": {
         "aabb_max": [
           0.07993510365486145,
-          0.1420000046491623,
-          0.07999999821186066
+          0.07999999821186066,
+          0.06599999964237213
         ],
         "aabb_min": [
           -0.07993510365486145,
-          -0.06599999964237213,
-          -0.07974059879779816
+          -0.07974059879779816,
+          -0.1420000046491623
         ],
         "area": 0.12026657040201269,
         "centroid": [
           7.294882584163612e-05,
-          0.05532395583720321,
-          0.008848702103032208
+          0.008848702103032208,
+          -0.05532395583720321
         ],
-        "digest": "e357d17178271cefa9a4f8d6e7ae67d00cf51a4bd6b6421019d2c95da686d992",
+        "digest": "1dd51390dc15031db293f0113ff9a23d6e6b918ab44ab57520b8a822891f0ba7",
         "triangles": 1010
       },
       "materials": "meshkit",
       "meshkit": "0.1.0",
       "normal_deviation": [
-        4.539925855111541,
+        4.539925855111621,
         8.636128662227105,
-        14.547472262175395
+        14.54747226217537
       ],
       "normals": "smoothed",
-      "sha256": "d0395aaabc522852db884aa6ac797ce23468602db62d0e5791dfa5b08cac9982",
+      "sha256": "8c6147a079652eab1f53b3dc67bf3b33a03a0a30c6314d3bfc38cdbd0418e3cc",
       "smooth_angle": 30.0,
       "source": "motoman_sia5d_support/meshes/sia5d/visual/link_1.dae",
-      "source_sha256": "421740f4034b21cd9accefa1ef667f60b2dad1963f04deeda1a25e528d4b802e"
+      "source_sha256": "05007a6d5795fbccfc5c0f2d9768155cb143f6187295209da3d5ff9ade5339a2"
     },
     "motoman_sia5d_support/meshes/sia5d/visual/link_2.glb": {
       "geometry": {
         "aabb_max": [
           0.0689999982714653,
-          0.0719003975391388,
-          0.06599999964237213
+          0.06599999964237213,
+          0.18299999833106995
         ],
         "aabb_min": [
           -0.07196280360221863,
-          -0.18299999833106995,
-          -0.07900000363588333
+          -0.07900000363588333,
+          -0.0719003975391388
         ],
         "area": 0.11826462787745093,
         "centroid": [
           -0.00010593035677923945,
-          -0.0664088806158086,
-          -0.016968848829047693
+          -0.016968848829047693,
+          0.06640888061580862
         ],
-        "digest": "1be572d2a7da2b8c5397e9520971d51d61a1883c3500ec490da8c9e2f74a7071",
+        "digest": "6bac61cd8677ace07a674ae698795ff1623839cfacb500e1f995297a3d08f2ef",
         "triangles": 1616
       },
       "materials": "meshkit",
       "meshkit": "0.1.0",
       "normal_deviation": [
         4.546258175518461,
-        10.586718365252002,
-        15.000153298233414
+        10.586718365252011,
+        15.0001532982334
       ],
       "normals": "smoothed",
-      "sha256": "90634d22c26d2b5921b421c53ebbaaa5214cd85e42b5627b34c0cb80b0253ca2",
+      "sha256": "6eb877c3de14ec1edf97dcfdc7c01274b867d0a56082c4e4bebd34994c0e2ecd",
       "smooth_angle": 30.0,
       "source": "motoman_sia5d_support/meshes/sia5d/visual/link_2.dae",
-      "source_sha256": "cc27d3a6663ae2839e3bffb32c1349b2ab4e810623f168092510f76f65ce2b2e"
+      "source_sha256": "5d34089c8371fa11efc90f38d7c66f46cab5882fe48bfb1aabf0efde2da9d52e"
     },
     "motoman_sia5d_support/meshes/sia5d/visual/link_3.glb": {
       "geometry": {
         "aabb_max": [
           0.13979600369930267,
-          0.11299999803304672,
-          0.0729999989271164
+          0.0729999989271164,
+          0.05468669906258583
         ],
         "aabb_min": [
           -0.06849980354309082,
-          -0.05468669906258583,
-          -0.0685001015663147
+          -0.0685001015663147,
+          -0.11299999803304672
         ],
         "area": 0.10116094932249783,
         "centroid": [
           0.038310500880116075,
-          0.041414571301122534,
-          0.011078802606656234
+          0.011078802606656234,
+          -0.041414571301122534
         ],
-        "digest": "bfc6246bd667df9b73a14bedae455fdba6cbfadde2be39c95b203b395729cc9e",
+        "digest": "807e0ecc8e1b60edbc1aa91c8cad636ddbbb76d31a611399f8d1d69cc0ac3fe3",
         "triangles": 1366
       },
       "materials": "meshkit",
@@ -9515,44 +9515,44 @@
         15.688028339418151
       ],
       "normals": "smoothed",
-      "sha256": "0d092ab74a2fe04381680594e0a797d78bb4c45dbe6fd5b1dda73376a727c2d8",
+      "sha256": "2792f298c4f664184b0f24a61338ed7661ed80307922c4196e200f229174deef",
       "smooth_angle": 30.0,
       "source": "motoman_sia5d_support/meshes/sia5d/visual/link_3.dae",
-      "source_sha256": "881412f3f77702897b09b85c069904f84caa272ca141009915b81e496d428045"
+      "source_sha256": "ccb26079129763c5356c7afb7b8d25b305d2528635e1eb8ebdb9d816b1ad380c"
     },
     "motoman_sia5d_support/meshes/sia5d/visual/link_4.glb": {
       "geometry": {
         "aabb_max": [
           0.14499999582767487,
-          0.05749880149960518,
-          0.054999999701976776
+          0.054999999701976776,
+          0.11500000208616257
         ],
         "aabb_min": [
           -0.05748099833726883,
-          -0.11500000208616257,
-          -0.07599999755620956
+          -0.07599999755620956,
+          -0.05749880149960518
         ],
         "area": 0.08721917048618005,
         "centroid": [
           0.05069064933941396,
-          -0.0327148356457329,
-          -0.016451404766057536
+          -0.016451404766057533,
+          0.0327148356457329
         ],
-        "digest": "67c83c8870b1c9935f716aa1551550b231bc63cf9c5eecafe0f35ef0e8f69c0e",
+        "digest": "bd0808605d585109a6fded8d2036537644ce0a9224de418b6489dca46ffb34ff",
         "triangles": 1934
       },
       "materials": "meshkit",
       "meshkit": "0.1.0",
       "normal_deviation": [
-        3.588019092843127,
-        9.309267943445692,
+        3.5880190928429743,
+        9.309267943445695,
         14.447478071725747
       ],
       "normals": "smoothed",
-      "sha256": "d0d9ac13428513e7f018bd45309dd72b68904b45f4eaec998319d71d4edc8711",
+      "sha256": "19c3aff7cf81483894e8ec249ddd1169d0f2071197328e28b5819c92054aa09e",
       "smooth_angle": 30.0,
       "source": "motoman_sia5d_support/meshes/sia5d/visual/link_4.dae",
-      "source_sha256": "0c32ad83e7ef473af92397894ee2a5fe23c7d119d005324b63c455e58465bbae"
+      "source_sha256": "408e87a5dd05c6e31c1ad8b21e959aeff7a6f8b4e06dbf561e4c08e7c9444a29"
     },
     "motoman_sia5d_support/meshes/sia5d/visual/link_5.glb": {
       "geometry": {
@@ -9563,98 +9563,98 @@
         ],
         "aabb_min": [
           -0.13600000739097595,
-          -0.05249999836087227,
-          -0.05999999865889549
+          -0.05999999865889549,
+          -0.05249999836087227
         ],
         "area": 0.07115780183785032,
         "centroid": [
           -0.05573446763109972,
-          3.999271989606667e-07,
-          -0.006205991386168219
+          -0.006205991386168219,
+          -3.9992719895990486e-07
         ],
-        "digest": "064d40f8e0a80cbb45a1082f3113ed0291e5c36f60095613e5929664b5d35be5",
+        "digest": "fc0cc1e91abb17df2db617cfb4d01a02a99b95d4c6c5f49ca19f2ca3c7475c43",
         "triangles": 1970
       },
       "materials": "meshkit",
       "meshkit": "0.1.0",
       "normal_deviation": [
-        2.7093231959669515,
-        5.511416261990911,
+        2.709323195966817,
+        5.511416261990852,
         8.149268360725436
       ],
       "normals": "smoothed",
-      "sha256": "80594183e047d66dee05ed7e5e54362239846f1e406ca9dfc66750ec2ce22ba2",
+      "sha256": "df43ed4b2c511a921d5826d945ed856d1891c78d4321a68a2cb87c35db4f57e4",
       "smooth_angle": 30.0,
       "source": "motoman_sia5d_support/meshes/sia5d/visual/link_5.dae",
-      "source_sha256": "5d2c6903a44deeefd606da3d1fa4e8e281e7f9bc19a4d7aff9723b61d2734b0a"
+      "source_sha256": "db4bd83ffe37025e0f1d355af2e80cc77f02a658165c2fb8f763b574c4ecaca2"
     },
     "motoman_sia5d_support/meshes/sia5d/visual/link_6.glb": {
       "geometry": {
         "aabb_max": [
           0.13600000739097595,
-          0.04600000008940697,
-          0.05999999865889549
+          0.05999999865889549,
+          0.044997699558734894
         ],
         "aabb_min": [
           -0.04500000178813934,
-          -0.044997699558734894,
-          -0.04500000178813934
+          -0.04500000178813934,
+          -0.04600000008940697
         ],
         "area": 0.054985296991158505,
         "centroid": [
           0.05165389576175901,
-          0.00020547921126577406,
-          0.014201618198643646
+          0.014201618198643646,
+          -0.00020547921126577308
         ],
-        "digest": "929f56e978937c0c2d91808e0d92ad2e6a782510ee13b20f16e3dbbd62e932e0",
+        "digest": "986f95ff31b30a9a5ed5615d4f46402740b2d9bd67ad311cfbc1abe518685de8",
         "triangles": 1342
       },
       "materials": "meshkit",
       "meshkit": "0.1.0",
       "normal_deviation": [
-        5.258510336184418,
+        5.25851033618428,
         12.517239626409632,
-        16.529763898750183
+        16.529763898750165
       ],
       "normals": "smoothed",
-      "sha256": "f82380dea7322a2ba2ff1afc989284bfdf8331ab65143373185da8a5d68aa7fc",
+      "sha256": "27450985a46969cf4ecbab4561cdb7e61111aac979afd02c6240f9a62b8ff2f0",
       "smooth_angle": 30.0,
       "source": "motoman_sia5d_support/meshes/sia5d/visual/link_6.dae",
-      "source_sha256": "1b555b9a9e34f46e3e59fa6d9d144e182e99366768bab14accf45835bdd754ed"
+      "source_sha256": "570db1ba698cb0b44224b125e4cd93bf2fe99b011c543e8686e86fa5facd5660"
     },
     "motoman_sia5d_support/meshes/sia5d/visual/link_7.glb": {
       "geometry": {
         "aabb_max": [
           0.010999999940395355,
-          0.03987149894237518,
-          0.039000000804662704
+          0.039000000804662704,
+          0.041623201221227646
         ],
         "aabb_min": [
           -8.022230408720639e-15,
-          -0.041623201221227646,
-          -0.039000000804662704
+          -0.039000000804662704,
+          -0.03987149894237518
         ],
         "area": 0.012781117392756433,
         "centroid": [
           0.005449469746860643,
-          -0.000621740120259025,
-          -0.00035721739740262676
+          -0.00035721739740262676,
+          0.000621740120259025
         ],
-        "digest": "a9fc6c9ff88de0b52affcdc4bf7869db1202868dc03b15a6ea6b77ea8bab38fb",
+        "digest": "a94c148434c20f620956509e26abcb2559c23782c4619acc3ba9e5b75865ea29",
         "triangles": 456
       },
       "materials": "meshkit",
       "meshkit": "0.1.0",
       "normal_deviation": [
-        3.0158668473522,
+        3.015866847352139,
         8.483355732676147,
         21.37627929061157
       ],
       "normals": "smoothed",
-      "sha256": "0d95515b0f767ad85c779bce124c0ca942f799c4f792ed1d7a275d1344d0734d",
+      "sha256": "a1a6c083c51472400cbfc12c0347a058f0a078fd63db1f5063220e8d6253a53e",
       "smooth_angle": 30.0,
       "source": "motoman_sia5d_support/meshes/sia5d/visual/link_7.dae",
-      "source_sha256": "0ffd32f8798cd9c150c62b15fa14055616f2abceca5f80150f6d686b96dbed0b"
+      "source_sha256": "7f59c01e3ff393c233e31c838bc5dc8a2780c861eb586d9db29439d5c4af0210"
     },
     "motoman_up50n_support/meshes/up50n_35/visual/base_link.glb": {
       "geometry": {
