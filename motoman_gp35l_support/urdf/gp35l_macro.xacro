@@ -26,7 +26,7 @@
       </visual>
       <collision>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_1.stl"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_1_s.stl"/>
         </geometry>
       </collision>
     </link>
@@ -39,7 +39,7 @@
       </visual>
       <collision>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_2.stl"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_2_l.stl"/>
         </geometry>
       </collision>
     </link>
@@ -52,7 +52,7 @@
       </visual>
       <collision>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_3.stl"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_3_u.stl"/>
         </geometry>
       </collision>
     </link>
@@ -65,7 +65,7 @@
       </visual>
       <collision>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_4.stl"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_4_r.stl"/>
         </geometry>
       </collision>
     </link>
@@ -78,7 +78,7 @@
       </visual>
       <collision>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_5.stl"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_5_b.stl"/>
         </geometry>
       </collision>
     </link>
@@ -91,7 +91,7 @@
       </visual>
       <collision>
         <geometry>
-          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_6.stl"/>
+          <mesh filename="package://motoman_gp35l_support/meshes/gp35l/collision/link_6_t.stl"/>
         </geometry>
       </collision>
     </link>
